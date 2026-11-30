@@ -1,0 +1,1741 @@
+{
+ "file_title": "BODY_FALYF_Beginner_to_Intermediate_Mens_SC_Evening_Ages21-28_3-6Day_12Week",
+ "folder": "BODY_FALYF_Beginner_to_Intermediate_Mens_SC_Evening_Ages21-28_3-6Day_12Week",
+ "level": "Start Up",
+ "include_calisthenics": true,
+ "accent": "orange",
+ "system": "Men's S&C",
+ "split_name": "Evening 21-28",
+ "cover_kicker": "STRENGTH & CONDITIONING / MEN'S EVENING SERIES / AGES 21-28",
+ "title": [
+  "LEVEL ",
+  "UP"
+ ],
+ "subtitle": "PRIME 21-28 / 3-6 DAYS / 12 WEEKS",
+ "intro": "Build real strength and conditioning after work with a 12 week evening plan that moves from Start Up to Faith is Fitness, so the days per week rise as your fitness does, every muscle trains at least twice a week and each session starts heavy while you're fresh.",
+ "details": [
+  {
+   "value": "3-6",
+   "label": "Days per week"
+  },
+  {
+   "value": "13",
+   "label": "Sessions"
+  },
+  {
+   "value": "12",
+   "label": "Weeks"
+  },
+  {
+   "value": "21-28",
+   "label": "Age bracket"
+  }
+ ],
+ "week_title": "THE 12 WEEKS",
+ "week_heads": [
+  "Weeks",
+  "Days / Phase",
+  "Split",
+  "Level / Sessions"
+ ],
+ "week_badge": "W1-12",
+ "week": [
+  {
+   "day": "W1-3",
+   "session": "3-DAY FOUNDATION",
+   "lead": "3-Day Full Body",
+   "focus": "Start Up / FB A / FB B / FB C"
+  },
+  {
+   "day": "W4",
+   "session": "3-DAY RECOVERY",
+   "lead": "3-Day Full Body",
+   "focus": "Start Up / FB A / FB B / FB C"
+  },
+  {
+   "day": "W5-7",
+   "session": "4-DAY BUILD",
+   "lead": "4-Day Upper Lower",
+   "focus": "Start Up / UA / LA / UB / LB"
+  },
+  {
+   "day": "W8",
+   "session": "3-DAY RECOVERY",
+   "lead": "3-Day Full Body",
+   "focus": "Start Up / FB A / FB B / FB C"
+  },
+  {
+   "day": "W9-11",
+   "session": "6-DAY INTENSIFY",
+   "lead": "6-Day PPL",
+   "focus": "Faith is Fitness / Push A / Pull A / Legs A / Push B / Pull B / Legs B"
+  },
+  {
+   "day": "W12",
+   "session": "4-DAY REASSESS",
+   "lead": "4-Day Upper Lower",
+   "focus": "Faith is Fitness / UA / LA / UB / LB"
+  },
+  {
+   "day": "OFF",
+   "session": "REST DAYS",
+   "lead": "20-30 min walk + 10 min mobility",
+   "focus": "Every week / sleep 7-9 hours"
+  }
+ ],
+ "cover_notes": [
+  {
+   "label": "Why this layout",
+   "text": "Weeks 1-8 build the lifts on 3 and 4 days a week, the lighter weeks drop back to 3 full body days, and Weeks 9-11 climb to 6 days before Week 12 resets to 4 days so you reassess fresh."
+  },
+  {
+   "label": "Evening sessions",
+   "text": "Eat a carb and protein meal 2-3 hours before you train, keep caffeine at least 6 hours away from bedtime, finish at least 2 hours before bed and close with 5 minutes of slow breathing and light stretching to wind down."
+  },
+  {
+   "label": "PRIME 21-28",
+   "text": "Your recovery is at its fastest, so this bracket earns the heaviest barbell work, the lowest rep floors and full 6-day weeks."
+  }
+ ],
+ "days": [
+  {
+   "name": "Full Body A",
+   "title": [
+    "FULL BODY ",
+    "A"
+   ],
+   "subtitle": "WEEKS 1-4 + 8",
+   "session": "A",
+   "focus": "Squat & Press Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Full Body A builds your squat and press, so the barbell back squat and barbell flat bench press come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "3-DAY FULL BODY / DAY 1 OF 3",
+   "day_card": "DAY 1",
+   "doc_day": "Weeks 1-4 + 8 / 3-Day Full Body Day 1",
+   "no_calisthenics": true,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (leg swings, hip circles, walking knee hugs, bodyweight squats), and after it do 2-3 lighter ramp-up sets of barbell back squat chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Banded Glute Bridge",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "SQUAT & PRESS STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Back Squat",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Barbell Flat Bench Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Seated Reverse Grip Lat Pulldowns",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Dumbbell Lateral Raise",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Dumbbell Walking Lunges",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Dumbbell Row",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Seated Leg Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Cable Rope Triceps Pushdown",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Push-Ups",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Forearm Plank",
+       "sets": "2-3 × 20-40s",
+       "effort": "HOLD",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Full Body B",
+   "title": [
+    "FULL BODY ",
+    "B"
+   ],
+   "subtitle": "WEEKS 1-4 + 8",
+   "session": "B",
+   "focus": "Hinge & Overhead Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Full Body B builds your hinge and overhead press, so the conventional deadlift and standing barbell overhead press come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "3-DAY FULL BODY / DAY 2 OF 3",
+   "day_card": "DAY 2",
+   "doc_day": "Weeks 1-4 + 8 / 3-Day Full Body Day 2",
+   "no_calisthenics": true,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (cat-cow, hip circles, leg swings, bodyweight good mornings), and after it do 2-3 lighter ramp-up sets of conventional deadlift chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Pull-Aparts",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "HINGE & OVERHEAD STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Conventional Deadlift",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Standing Barbell Overhead Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Incline Dumbbell Bench Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Seated Cable Row",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Bulgarian Split Squats",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Dumbbell Bench Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Leg Extension",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Dumbbell Bicep Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Inverted Rows",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Side Plank",
+       "sets": "2-3 × 20-30s/side",
+       "effort": "HOLD",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Full Body C",
+   "title": [
+    "FULL BODY ",
+    "C"
+   ],
+   "subtitle": "WEEKS 1-4 + 8",
+   "session": "C",
+   "focus": "Leg Drive & Row Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Full Body C builds leg drive and a strong back, so the zercher squat and barbell rows come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "3-DAY FULL BODY / DAY 3 OF 3",
+   "day_card": "DAY 3",
+   "doc_day": "Weeks 1-4 + 8 / 3-Day Full Body Day 3",
+   "no_calisthenics": true,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (leg swings, hip circles, walking knee hugs, bodyweight squats), and after it do 2-3 lighter ramp-up sets of zercher squat chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Face Pull",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "LEG DRIVE & ROW STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Zercher Squat",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Barbell Rows",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Flat Chest Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Dumbbell Romanian Deadlift",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Dumbbell Step-Up",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Half-Kneeling Single-Arm Lat Pulldown",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Hammer Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Standing Calf Raise",
+       "sets": "4 × 12-20",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Bodyweight Squats",
+       "sets": "2-3 × 15-20",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Reverse Crunch",
+       "sets": "2-3 × 10-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Upper A",
+   "title": [
+    "UPPER ",
+    "A"
+   ],
+   "subtitle": "WEEKS 5-7 + 12",
+   "session": "A",
+   "focus": "Chest & Back Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Upper A trains the chest, back, shoulders and arms, so the barbell flat bench press and barbell rows come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "4-DAY UPPER LOWER / DAY 1 OF 4",
+   "day_card": "DAY 1",
+   "doc_day": "Weeks 5-7 + 12 / 4-Day Upper Lower Day 1",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, thoracic rotations, band dislocates, inchworms), and after it do 2-3 lighter ramp-up sets of barbell flat bench press chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Pull-Aparts",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "CHEST & BACK STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Flat Bench Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Barbell Rows",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Incline Dumbbell Bench Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Dumbbell Lateral Raise",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Arm Dumbbell Row",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Cable Chest Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Cable Rope Triceps Pushdown",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Dumbbell Bicep Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Push-Ups",
+       "sets": "2-3 × 10-20",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Forearm Plank",
+       "sets": "2-3 × 30-45s",
+       "effort": "HOLD",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Lower A",
+   "title": [
+    "LOWER ",
+    "A"
+   ],
+   "subtitle": "WEEKS 5-7 + 12",
+   "session": "A",
+   "focus": "Squat Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Lower A trains the quads, glutes and hamstrings, so the barbell back squat comes first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "4-DAY UPPER LOWER / DAY 2 OF 4",
+   "day_card": "DAY 2",
+   "doc_day": "Weeks 5-7 + 12 / 4-Day Upper Lower Day 2",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (leg swings, hip circles, walking knee hugs, bodyweight squats), and after it do 2-3 lighter ramp-up sets of barbell back squat chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Banded Glute Bridge",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "SQUAT STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Back Squat",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Leg Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Barbell Romanian Deadlift",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Bulgarian Split Squats",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Dumbbell Walking Lunges",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Leg Extension",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Standing Calf Raise",
+       "sets": "4 × 12-20",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Jump Squats",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Mountain Climbers",
+       "sets": "2-3 × 20-30s",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Upper B",
+   "title": [
+    "UPPER ",
+    "B"
+   ],
+   "subtitle": "WEEKS 5-7 + 12",
+   "session": "B",
+   "focus": "Press & Pull Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Upper B shifts the focus to the shoulders and lats, so the standing barbell overhead press and reverse grip pulldown come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "4-DAY UPPER LOWER / DAY 3 OF 4",
+   "day_card": "DAY 3",
+   "doc_day": "Weeks 5-7 + 12 / 4-Day Upper Lower Day 3",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, band dislocates, thoracic rotations, dead hangs), and after it do 2-3 lighter ramp-up sets of standing barbell overhead press chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Face Pull",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "PRESS & PULL STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Standing Barbell Overhead Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Seated Reverse Grip Lat Pulldowns",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Incline Smith Machine Chest Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Chest-Supported Dumbbell Row",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Half-Kneeling Single-Arm Lat Pulldown",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Dumbbell Bench Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Overhead Cable Triceps Extension",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Hammer Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Inverted Rows",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Burpees",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Lower B",
+   "title": [
+    "LOWER ",
+    "B"
+   ],
+   "subtitle": "WEEKS 5-7 + 12",
+   "session": "B",
+   "focus": "Deadlift Strength",
+   "type": "Strength & Conditioning",
+   "level": "Start Up",
+   "intensity": "Moderate",
+   "intro": "Lower B shifts the focus to the hips and hamstrings, so the conventional deadlift comes first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "4-DAY UPPER LOWER / DAY 4 OF 4",
+   "day_card": "DAY 4",
+   "doc_day": "Weeks 5-7 + 12 / 4-Day Upper Lower Day 4",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (cat-cow, hip circles, leg swings, bodyweight good mornings), and after it do 2-3 lighter ramp-up sets of conventional deadlift chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Banded Lateral Walk",
+       "sets": "2-3 × 10-12/side",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "DEADLIFT STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Conventional Deadlift",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Barbell Hip Thrust",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Goblet Squats",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Leg Romanian Deadlift",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Dumbbell Lateral Lunge",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 12-15 reps of light-moderate weight, RIR 1-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Seated Leg Curl",
+       "sets": "4 × 12-15",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Seated Calf Raise",
+       "sets": "4 × 12-20",
+       "effort": "RIR 1-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Hanging Knee Raises",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "High Knees",
+       "sets": "2-3 × 20-30s",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Push A",
+   "title": [
+    "PUSH ",
+    "A"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "A",
+   "focus": "Chest Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Push A trains the chest, shoulders and triceps, so the barbell flat bench press and incline barbell bench press come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 1 OF 6",
+   "day_card": "DAY 1",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 1",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, thoracic rotations, band dislocates, inchworms), and after it do 2-3 lighter ramp-up sets of barbell flat bench press chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band External Rotation",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "CHEST STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Flat Bench Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Incline Barbell Bench Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Seated Dumbbell Shoulder Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Incline Cable Flys",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Arm Dumbbell Shoulder Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Cable Chest Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Overhead Cable Triceps Extension",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Machine Chest Flys",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Dips",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Push-Ups",
+       "sets": "2-3 × 10-20",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Pull A",
+   "title": [
+    "PULL ",
+    "A"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "A",
+   "focus": "Row Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Pull A trains the back, rear delts and biceps, so the barbell rows and reverse grip pulldown come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 2 OF 6",
+   "day_card": "DAY 2",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 2",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, band dislocates, thoracic rotations, dead hangs), and after it do 2-3 lighter ramp-up sets of barbell rows chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Pull-Aparts",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "ROW STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Rows",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Seated Reverse Grip Lat Pulldowns",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Seated Cable Row",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Dumbbell Shrugs",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Arm Dumbbell Row",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Half-Kneeling Single-Arm Lat Pulldown",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Dumbbell Bicep Curl",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Forearm Curls with Curlbar",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Inverted Rows",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Hanging Knee Raises",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Legs A",
+   "title": [
+    "LEGS ",
+    "A"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "A",
+   "focus": "Squat Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Legs A trains the quads, glutes and hamstrings, so the barbell back squat comes first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 3 OF 6",
+   "day_card": "DAY 3",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 3",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (leg swings, hip circles, walking knee hugs, bodyweight squats), and after it do 2-3 lighter ramp-up sets of barbell back squat chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Banded Glute Bridge",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "SQUAT STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Barbell Back Squat",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Leg Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Seated Leg Curl",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Bulgarian Split Squats",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Dumbbell Walking Lunges",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Leg Extension",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Standing Calf Raise",
+       "sets": "4 × 12-20",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Jump Squats",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Side Plank",
+       "sets": "2-3 × 20-40s/side",
+       "effort": "HOLD",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Push B",
+   "title": [
+    "PUSH ",
+    "B"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "B",
+   "focus": "Overhead Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Push B leads with the shoulders, so the standing barbell overhead press and incline dumbbell bench press come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 4 OF 6",
+   "day_card": "DAY 4",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 4",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, thoracic rotations, band dislocates, inchworms), and after it do 2-3 lighter ramp-up sets of standing barbell overhead press chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band External Rotation",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "OVERHEAD STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Standing Barbell Overhead Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "Incline Dumbbell Bench Press",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Dumbbell Flat Bench Press",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Decline Cable Flys",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Arm Landmine Press",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Cable Chest Fly",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Cable Lateral Raise",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Cable Rope Triceps Pushdown",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Pike Push-Ups",
+       "sets": "2-3 × 8-12",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Tricep Dips",
+       "sets": "2-3 × 8-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Pull B",
+   "title": [
+    "PULL ",
+    "B"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "B",
+   "focus": "Vertical Pull Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Pull B leads with the vertical pull, so the weighted pull-ups and t-bar row come first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 5 OF 6",
+   "day_card": "DAY 5",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 5",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (arm circles, band dislocates, thoracic rotations, dead hangs), and after it do 2-3 lighter ramp-up sets of weighted pull-ups chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Band Face Pull",
+       "sets": "2-3 × 10-12",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "VERTICAL PULL STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Weighted Pull-Ups",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      },
+      {
+       "name": "T-Bar Row",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Straight-Arm Cable Pulldown",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Reverse Pec Deck",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Arm Cable Row",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Single-Arm Seated Machine Row",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Hammer Curl",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Incline Dumbbell Curl",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Pull-Ups",
+       "sets": "2-3 × 5-10",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Forearm Plank",
+       "sets": "2-3 × 30-45s",
+       "effort": "HOLD",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "Legs B",
+   "title": [
+    "LEGS ",
+    "B"
+   ],
+   "subtitle": "WEEKS 9-11",
+   "session": "B",
+   "focus": "Hinge Strength",
+   "type": "Strength & Conditioning",
+   "level": "Faith is Fitness",
+   "intensity": "Moderate-High",
+   "intro": "Legs B leads with the hinge, so the conventional deadlift comes first while you're fresh and the load lightens through every segment to a strong finish.",
+   "day_label": "6-DAY PPL / DAY 6 OF 6",
+   "day_card": "DAY 6",
+   "doc_day": "Weeks 9-11 / 6-Day PPL Day 6",
+   "no_calisthenics": false,
+   "segments": {
+    "warmup": {
+     "mission": "ACTIVATION",
+     "note": "Before this exercise, perform 5-10 min of Dynamic and Mobility Stretching (cat-cow, hip circles, leg swings, bodyweight good mornings), and after it do 2-3 lighter ramp-up sets of conventional deadlift chosen from about 40%, 55% and 70% of your working weight.",
+     "rows": [
+      {
+       "name": "Banded Lateral Walk",
+       "sets": "2-3 × 10-12/side",
+       "effort": "LIGHT",
+       "rest": "15-30S"
+      }
+     ]
+    },
+    "compound": {
+     "mission": "HINGE STRENGTH",
+     "prescription": "Weekly loading from the 12-Week Loading page, RIR guided / 2-3 min rest, after 2-3 ramp-up sets.",
+     "rows": [
+      {
+       "name": "Conventional Deadlift",
+       "sets": "Weekly loading",
+       "effort": "SEE LOADING",
+       "rest": "2-3 MIN"
+      }
+     ]
+    },
+    "superset": {
+     "rows": [
+      {
+       "name": "A1. Barbell Hip Thrust",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "-",
+       "pair": "PAIR A"
+      },
+      {
+       "name": "A2. Goblet Squats",
+       "sets": "3 × 10-12",
+       "effort": "RIR 1-3",
+       "rest": "60-90S",
+       "pair": "PAIR A"
+      }
+     ]
+    },
+    "bilateral": {
+     "rows": [
+      {
+       "name": "Single-Leg Romanian Deadlift",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      },
+      {
+       "name": "Dumbbell Step-Up",
+       "sets": "3-4 × 10-12/side",
+       "effort": "RIR 2-3",
+       "rest": "90S"
+      }
+     ]
+    },
+    "isolation": {
+     "prescription": "4 × 10-15 reps of light-moderate weight, RIR 0-2 / 45-60s rest",
+     "rows": [
+      {
+       "name": "Seated Leg Curl",
+       "sets": "4 × 10-15",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      },
+      {
+       "name": "Seated Calf Raise",
+       "sets": "4 × 12-20",
+       "effort": "RIR 0-2",
+       "rest": "45-60S"
+      }
+     ]
+    },
+    "calisthenics": {
+     "rows": [
+      {
+       "name": "Reverse Crunch",
+       "sets": "2-3 × 10-15",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      },
+      {
+       "name": "Mountain Climbers",
+       "sets": "2-3 × 20-30s",
+       "effort": "HIGH",
+       "rest": "30-60S"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "loading": {
+  "kicker": "12-WEEK LOADING",
+  "title": [
+   "12-WEEK ",
+   "LOADING"
+  ],
+  "subtitle": "COMPOUND SCHEDULE / RIR GUIDED",
+  "intro": "Three phases build from setting the groove to your heaviest clean working weights, with a lighter 3-day week after each of the first two phases and a reassessment in Week 12.",
+  "rows": [
+   {
+    "week": "W01",
+    "phase": "FOUNDATION",
+    "sets": "3 × 8-10",
+    "effort": "RIR 3",
+    "cue": "Learn the movement, pick a weight you could lift 3 more times",
+    "highlight": false,
+    "doc": "Week 1: 3 × 8-10, RIR 3, learn the movement, pick a weight you could lift 3 more times"
+   },
+   {
+    "week": "W02",
+    "phase": "FOUNDATION",
+    "sets": "3 × 8-10",
+    "effort": "RIR 2-3",
+    "cue": "Add a small amount of weight if every set felt smooth",
+    "highlight": false,
+    "doc": "Week 2: 3 × 8-10, RIR 2-3, add a small amount of weight if every set felt smooth"
+   },
+   {
+    "week": "W03",
+    "phase": "FOUNDATION",
+    "sets": "4 × 8",
+    "effort": "RIR 2",
+    "cue": "Same reps, slightly heavier",
+    "highlight": false,
+    "doc": "Week 3: 4 × 8, RIR 2, same reps, slightly heavier"
+   },
+   {
+    "week": "W04",
+    "phase": "RECOVERY",
+    "sets": "3 × 8",
+    "effort": "RIR 3-4",
+    "cue": "3 lighter days, about 10% off Week 3",
+    "highlight": true,
+    "doc": "Week 4 (Recovery): 3 × 8, RIR 3-4, 3 lighter days, about 10% off Week 3"
+   },
+   {
+    "week": "W05",
+    "phase": "BUILD",
+    "sets": "4 × 8",
+    "effort": "RIR 2",
+    "cue": "New split, start just above your Week 3 weight",
+    "highlight": false,
+    "doc": "Week 5: 4 × 8, RIR 2, new split, start just above your Week 3 weight"
+   },
+   {
+    "week": "W06",
+    "phase": "BUILD",
+    "sets": "4 × 6-8",
+    "effort": "RIR 2",
+    "cue": "Fewer reps, heavier load",
+    "highlight": false,
+    "doc": "Week 6: 4 × 6-8, RIR 2, fewer reps, heavier load"
+   },
+   {
+    "week": "W07",
+    "phase": "BUILD",
+    "sets": "5 × 6",
+    "effort": "RIR 1-2",
+    "cue": "Heaviest block so far",
+    "highlight": false,
+    "doc": "Week 7: 5 × 6, RIR 1-2, heaviest block so far"
+   },
+   {
+    "week": "W08",
+    "phase": "RECOVERY",
+    "sets": "3 × 6",
+    "effort": "RIR 3-4",
+    "cue": "3 lighter days, about 10% off Week 7",
+    "highlight": true,
+    "doc": "Week 8 (Recovery): 3 × 6, RIR 3-4, 3 lighter days, about 10% off Week 7"
+   },
+   {
+    "week": "W09",
+    "phase": "INTENSIFY",
+    "sets": "4 × 6",
+    "effort": "RIR 2",
+    "cue": "More days, start just above your Week 7 weight",
+    "highlight": false,
+    "doc": "Week 9: 4 × 6, RIR 2, more days, start just above your Week 7 weight"
+   },
+   {
+    "week": "W10",
+    "phase": "INTENSIFY",
+    "sets": "4 × 5-6",
+    "effort": "RIR 1-2",
+    "cue": "Push the load with clean form",
+    "highlight": false,
+    "doc": "Week 10: 4 × 5-6, RIR 1-2, push the load with clean form"
+   },
+   {
+    "week": "W11",
+    "phase": "INTENSIFY",
+    "sets": "4 × 5",
+    "effort": "RIR 1",
+    "cue": "Top working weights of the program",
+    "highlight": false,
+    "doc": "Week 11: 4 × 5, RIR 1, top working weights of the program"
+   },
+   {
+    "week": "W12",
+    "phase": "REASSESS",
+    "sets": "3 × 5",
+    "effort": "RIR 1-2",
+    "cue": "Compare weights to Week 1, retake body weight, waist and photos",
+    "highlight": true,
+    "doc": "Week 12 (Reassess): 3 × 5, RIR 1-2, compare weights to Week 1, retake body weight, waist and photos"
+   }
+  ],
+  "rules": [
+   "Weekly loading applies to every Compound lift (barbell back squat, barbell flat bench press, conventional deadlift, standing barbell overhead press, zercher squat, barbell rows, seated reverse grip lat pulldowns, incline barbell bench press, incline dumbbell bench press, weighted pull-ups and t-bar row), and loads are set by RIR, so no 1RM test is needed.",
+   "3-Day weeks train Days 1, 3 and 5, 4-Day weeks train Days 1, 2, 4 and 5, 5-Day weeks train Days 1, 2, 3, 5 and 6, and 6-Day weeks train Days 1-6, so Day 7 is always off.",
+   "Superset, Bilateral & Unilateral and Isolation: once you hit the top of the rep range on every set with good form, add a small amount of weight next session.",
+   "Calisthenics starts in Week 9 at the Faith is Fitness level, 2 sets in Week 9 and 3 sets from Week 10, adding reps or seconds each week while form stays clean.",
+   "Ages 21-28: recovery is fast, so push the top of each phase hard, but never trade form for load or skip the recovery weeks."
+  ],
+  "doc_heading": "Compound 12-Week Loading (schedules)"
+ },
+ "doc": {
+  "h1": "LEVEL UP: Men's S&C Evening 21-28",
+  "goal_line": "Build Strength & Conditioning",
+  "level_line": "· Start Up to Faith is Fitness · 3-6 Days · 12 Weeks · Training Layout",
+  "date": "Nov 30, 2026",
+  "week_list": [
+   "Weeks 1-3: 3-Day Full Body (Start Up, Foundation)",
+   "Week 4: 3-Day Full Body (Start Up, Recovery)",
+   "Weeks 5-7: 4-Day Upper Lower (Start Up, Build)",
+   "Week 8: 3-Day Full Body (Start Up, Recovery)",
+   "Weeks 9-11: 6-Day Push Pull Legs (Faith is Fitness, Intensify)",
+   "Week 12: 4-Day Upper Lower (Faith is Fitness, Reassess)"
+  ],
+  "rest_note": "Rest days: 20-30 minute walk plus 10 minutes of mobility, and 7-9 hours of sleep since you train in the evening."
+ }
+}
